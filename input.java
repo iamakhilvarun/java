@@ -23,6 +23,9 @@ public class input {
 
         float marks = input.nextFloat();
         System.out.println(marks);
+
+        input.close();
+        input1.close();
     }
 
 }
