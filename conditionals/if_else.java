@@ -1,6 +1,6 @@
 package conditionals;
 
-public class Main {
+public class if_else {
 
     public static void main(String[] args) {
         /*
