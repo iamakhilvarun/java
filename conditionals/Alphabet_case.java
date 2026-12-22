@@ -18,6 +18,8 @@ public class Alphabet_case {
         }
         else{
             System.out.println("Not a valid alphabet");
+
+        in.close();
         }
     }
 }
