@@ -1,6 +1,6 @@
 package functions;
 
-public class greetings {
+public class Greetings {
     public static void main(String[] args) {
         greet();
     }
