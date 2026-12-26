@@ -175,7 +175,7 @@ I'm keeping this repository as a record of what I've learned, the problems I've 
 - [x] Conditional Statements
 - [x] Loops
 - [x] Functions and Methods
-- [ ] Arrays
+- [x] Arrays
 
 *More concepts and practice problems will be added as I continue learning Java.*
 
