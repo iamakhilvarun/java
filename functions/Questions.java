@@ -15,29 +15,25 @@ public class Questions {
         in.close();
 
         for (int i = 0; i < 10000; i++) {
-            if(isarmStrong(i)){
+            if (isarmStrong(i)) {
                 System.out.println(i);
             }
         }
     }
 
     // print all the 3-digits armstrong numbers
+    static boolean isarmStrong(int n) {
+        int original = n;
+        int sum = 0;
 
-    static boolean isarmStrong(int n){
-        int original =n;
-        int sum =0;
-
-        while(n>0){
-            int rem =n %10;
-            n=n/10;
-            int cube =rem*rem*rem;
-            sum=sum+cube;
+        while (n > 0) {
+            int rem = n % 10;
+            n = n / 10;
+            int cube = rem * rem * rem;
+            sum = sum + cube;
         }
-        return sum==original;
+        return sum == original;
     }
-
-
-
 
     // print True or False if number is prime
     static boolean isPrime(int n) {
