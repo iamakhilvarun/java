@@ -9,7 +9,7 @@ public class Findmin {
     // assuming the arr != 0
     // return the minimum value in array
     static int minimum(int[] arr) {
-        int ans = arr[0];
+        int ans = arr[0];// start with index 0
         for (int i = 1; i < arr.length; i++) {
             if (arr[i] < ans) {
                 ans = arr[i];
